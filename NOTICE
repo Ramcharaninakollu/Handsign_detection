@@ -1,0 +1,12 @@
+Hand Gesture Recognition — third-party attribution
+
+This repository adapts work from:
+
+- hand-gesture-recognition-mediapipe, Copyright (c) the upstream contributors, including Nikita Kiselov (kinivi):
+  https://github.com/kinivi/hand-gesture-recognition-mediapipe
+- hand-gesture-recognition-using-mediapipe, by Kazuhito Takahashi:
+  https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe
+
+The kinivi repository identifies itself as an English translation of the Kazuhito Takahashi project. The upstream project is licensed under the Apache License, Version 2.0. The full licence text is provided in LICENSE.
+
+Local changes in this repository are maintained separately from the upstream project. Refer to the upstream repositories for original authorship and history.
