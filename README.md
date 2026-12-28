@@ -1,34 +1,37 @@
-*Project Name: Hand Gesture Recognition Software*
+# Hand Gesture Recognition
 
-## Overview
-This project aims to develop a Hand Gesture Recognition Software using Python, Mediapipe, and OpenCV. The software detects and tracks hand movements and identifies 21 3D landmarks in real-time, enabling seamless gesture recognition through a webcam. The primary objective is to assist deaf individuals who face challenges with sign language communication. This README provides an overview of the project's functionalities, installation instructions, and usage guidelines.
+A Python-based hand gesture recognition project using MediaPipe, OpenCV and TensorFlow Lite.
 
-## Features
-- Real-time hand and finger tracking using Mediapipe and OpenCV.
-- Accurate identification of 21 3D landmarks for precise gesture recognition.
-- User-friendly interface for effortless interaction.
-- TensorFlow and NumPy integration for advanced capabilities.
-- Mobile device compatibility for versatility and scalability.
+## Project provenance
 
-## Installation
-1. Clone the repository: `git clone https://github.com/your-username/hand-gesture-recognition.git`
-2. Install the required dependencies: `pip install -r requirements.txt`
+This repository is an adaptation of the open-source project [hand-gesture-recognition-mediapipe](https://github.com/kinivi/hand-gesture-recognition-mediapipe) by **Nikita Kiselov (kinivi)**. That repository identifies itself as an English translation of [hand-gesture-recognition-using-mediapipe](https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe) by **Kazuhito Takahashi**.
 
-## Usage
-1. Run the application: `python main.py`
-2. Use the webcam to demonstrate hand gestures.
-3. The software will detect and display recognized gestures in real-time.
+The upstream project provides the core hand-landmark detection, gesture-classification workflow, model structure and training notebooks. This repository contains local educational changes and should not be represented as an independently authored implementation of that underlying work.
 
-## Contribution
-Contributions and feedback are welcome! If you encounter any issues or have suggestions for improvements, please feel free to submit a pull request or open an issue.
+## Requirements
 
-## Credits
-- Mediapipe: https://mediapipe.dev/
-- OpenCV: https://opencv.org/
-- TensorFlow: https://www.tensorflow.org/
-- NumPy: https://numpy.org/
+The original project uses MediaPipe, OpenCV and TensorFlow. Dependency versions may need adjustment for your Python version and operating system.
+
+## Run
+
+From the repository root, install compatible dependencies and run:
+
+```bash
+python app.py
+```
+
+The application uses the default webcam. Press Esc to exit.
+
+## Upstream references and credits
+
+- [kinivi/hand-gesture-recognition-mediapipe](https://github.com/kinivi/hand-gesture-recognition-mediapipe) — English translation and improvements.
+- [Kazuhito00/hand-gesture-recognition-using-mediapipe](https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe) — original project author.
+- [MediaPipe](https://mediapipe.dev/) — hand landmark detection.
+- [OpenCV](https://opencv.org/) — image capture and processing.
+- [TensorFlow](https://www.tensorflow.org/) — model tooling.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
 
-Feel free to contact us at [ramcharaninakollu@gmail.com](mailto:ramcharaninakollu@gmail.com) for any inquiries or collaborations.
+The upstream-derived portions are distributed under the Apache License, Version 2.0. See [LICENSE](LICENSE). Preserve the upstream attribution and licence when redistributing. Third-party dependencies and model assets may have their own terms; check those terms separately.
+
+This repository is an educational adaptation. Please consult the upstream repositories for the canonical implementation and its history.
